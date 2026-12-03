@@ -89,6 +89,7 @@ const projects = [
   },
   {
     title: 'Sonix IT',
+    shot: '/projects/sonix-it.jpg',
     source: 'https://github.com/abdullahprocom/Sonix-it',
     description: 'نموذج احترافي لموقع شركة يقدم خدمات تكنولوجيا المعلومات ويستعرض خبراتها بشكل موثوق وراقي.',
     icon: <Briefcase className="h-8 w-8" />,
@@ -109,6 +110,7 @@ const projects = [
   },
   {
     title: 'اتعلم تكنولوجيا ببساطه (YouTube)',
+    shot: '/projects/youtube.jpg',
     description: 'قناة تعليمية لتبسيط مفاهيم البرمجة والهاردوير للوطن العربي بأسلوب سهل وعملي.',
     icon: <Video className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #4d0000 0%, #260000 100%)',
@@ -233,14 +235,14 @@ export default function Projects() {
           {projects.map((project, idx) => (
             <div 
               key={idx}
-              className={`glass-card group overflow-hidden transition-all duration-700 flex flex-col h-full hover:-translate-y-3 hover:shadow-[0_0_30px_rgba(0,212,255,0.2)] ${
+              className={`project-card glass-card group overflow-hidden transition-all duration-700 flex flex-col h-full hover:-translate-y-3 hover:shadow-[0_0_30px_rgba(0,212,255,0.2)] ${
                 isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
               }`}
               style={{ transitionDelay: `${idx * 100}ms` }}
             >
               {/* Image/Visual Area - Placeholder for screenshots */}
               <div 
-                className="h-48 w-full relative overflow-hidden flex items-center justify-center border-b border-white/5"
+                className="h-72 sm:h-72 w-full relative overflow-hidden flex items-center justify-center border-b border-white/10 shrink-0"
                 style={{ background: project.image }}
               >
                 {project.shot && (
@@ -267,7 +269,7 @@ export default function Projects() {
               </div>
 
               {/* Content */}
-              <div className="p-6 flex flex-col flex-grow relative z-20 bg-slate-900/40 backdrop-blur-md">
+              <div className="p-6 pt-7 flex flex-col flex-grow relative z-20 bg-slate-900/20">
                 <h3 className="text-xl font-bold mb-3 text-slate-800 dark:text-white group-hover:text-neon-blue transition-colors">
                   {project.title}
                 </h3>
