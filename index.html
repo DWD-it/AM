@@ -1,14 +1,45 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Paint the right theme before the first frame; no flash, no layout shift.
+      (function () {
+        try {
+          var saved = localStorage.getItem('am-theme');
+          var theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          document.documentElement.setAttribute('data-theme', theme);
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      /* First-paint styles, inline so the very first frame is already on brand. */
+      html, body { margin: 0; background: #08090b; color: #f6f3ed; }
+      html[data-theme="light"], html[data-theme="light"] body { background: #f6f4ef; color: #14161a; }
+      #boot {
+        position: fixed; inset: 0; z-index: 90; display: flex; align-items: center; justify-content: center;
+        flex-direction: column; gap: 18px; background: inherit; transition: opacity 220ms ease;
+      }
+      #boot .mark {
+        font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; letter-spacing: 0.34em;
+        text-transform: uppercase; color: #9fa2a9;
+      }
+      #boot .bar { width: 132px; height: 1px; background: rgba(255,255,255,0.16); overflow: hidden; }
+      html[data-theme="light"] #boot .bar { background: rgba(20,22,26,0.16); }
+      #boot .bar span { display: block; width: 40%; height: 100%; background: #e2a76f; animation: boot-slide 1.1s ease-in-out infinite; }
+      @keyframes boot-slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+      @media (prefers-reduced-motion: reduce) { #boot .bar span { animation: none; width: 100%; } }
+    </style>
     <title>Abdullah Mohammed Ali Hassan | Web Developer & Hardware Engineer</title>
     <meta name="description" content="Abdullah Mohammed Ali Hassan (عبدالله محمد علي حسن) — web developer and electronics engineer in Alexandria, Egypt. Co-Founder at Magixa and IT student at Borg El Arab Technological University. مطور مواقع ومهندس إلكترونيات." />
     <meta name="keywords" content="Abdullah Mohammed, Abdullah Mohammed Ali Hassan, Abdallah Mohamed, عبدالله محمد علي, عبدالله محمد علي حسن, Portfolio, Web Developer, Full-Stack Developer, Hardware Engineer, Electronics, Arduino, IoT, React, Alexandria, Egypt, Borg El Arab, Magixa" />
     <meta name="author" content="Abdullah Mohammed Ali Hassan" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-    <meta name="theme-color" content="#030712" />
+    <meta name="theme-color" content="#08090b" />
     <meta name="color-scheme" content="dark light" />
     <link rel="canonical" href="https://abdullah-mohamed.magixa.tech/" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
@@ -105,9 +136,13 @@
     </script>
   </head>
   <body>
+    <div id="boot" aria-hidden="true">
+      <div class="mark">Abdullah Mohammed</div>
+      <div class="bar"><span></span></div>
+    </div>
     <div id="root">
       <!-- Static content for search engines and no-JS visitors. React replaces it on load. -->
-      <main style="font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:48px 20px;color:#e2e8f0;background:#030712;min-height:100vh">
+      <main style="font-family:Inter,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:56px 22px;color:#f6f3ed;background:#08090b;min-height:100vh;line-height:1.65">
         <h1>Abdullah Mohammed Ali Hassan (عبدالله محمد علي حسن)</h1>
         <p>Web developer and electronics engineer in Alexandria, Egypt. مطور مواقع ومهندس إلكترونيات في الإسكندرية، مصر.</p>
         <p>Co-Founder, <a href="https://magixa.tech/">Magixa</a>, since Aug 2026.</p>
