@@ -287,3 +287,28 @@ html:not(.dark) .input-glow:focus {
   from { opacity: 0; transform: translateY(24px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+
+/* Project cards: translucent frosted panels with real depth, image first. */
+.project-card {
+  background: rgba(255, 255, 255, 0.055) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 1rem !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.12) inset,
+    0 18px 40px -24px rgba(0, 0, 0, 0.9);
+  transition: transform 500ms cubic-bezier(.22,.61,.36,1), box-shadow 500ms, border-color 500ms, background 500ms;
+}
+
+.project-card:hover {
+  background: rgba(255, 255, 255, 0.075) !important;
+  border-color: rgba(255, 255, 255, 0.24) !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.16) inset,
+    0 26px 60px -28px rgba(0, 0, 0, 0.95);
+  transform: translateY(-6px);
+}
+
+.project-card img { display: block; }
