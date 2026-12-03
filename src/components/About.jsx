@@ -59,7 +59,8 @@ export default function About() {
               A YouTube channel where I break down programming and hardware into simple Arabic
               lessons: HTML, Python, Linux and electronics, explained with whiteboard animation.
             </p>
-            <a className="btn" href={facts.youtube} target="_blank" rel="noreferrer" style={{ alignSelf: 'flex-start', marginTop: 'auto' }}>
+            <p className="eyebrow" style={{ margin: '4px 0 0' }}>Arabic · programming &amp; hardware · whiteboard explainers</p>
+            <a className="btn" href={facts.youtube} target="_blank" rel="noreferrer" style={{ alignSelf: 'flex-start', marginTop: 4 }}>
               <Youtube size={16} /> Visit the channel <ArrowUpRight size={15} />
             </a>
           </div>
