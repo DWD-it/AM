@@ -523,3 +523,11 @@ section h2 {
 @media (max-width: 640px) {
   .eyebrow { letter-spacing: 0.18em; font-size: 0.62rem; }
 }
+
+/* Last of the old neon: the red YouTube glow reads off-palette. */
+.bg-red-500\/10,
+.bg-red-500\/20,
+.bg-red-500\/30,
+.bg-red-600\/10 { background: rgba(143, 179, 255, 0.1) !important; }
+
+.text-red-500 { color: var(--accent) !important; }
