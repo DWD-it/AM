@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abdallahmohamed.vercel.app/sitemap.xml
+Sitemap: https://abdullah-mohamed.magixa.tech/sitemap.xml
