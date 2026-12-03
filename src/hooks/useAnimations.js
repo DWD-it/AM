@@ -9,21 +9,47 @@ export function useInView(options = {}) {
   const ref = useRef(null);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          // Once visible, stop observing (animate once)
-          if (ref.current) observer.unobserve(ref.current);
-        }
-      },
-      { threshold: options.threshold || 0.15, rootMargin: options.rootMargin || '0px' }
-    );
+    const el = ref.current;
+    if (!el) {
+      setIsVisible(true);
+      return;
+    }
 
-    if (ref.current) observer.observe(ref.current);
+    let revealed = false;
+    let observer = null;
+
+    const reveal = () => {
+      if (revealed) return;
+      revealed = true;
+      setIsVisible(true);
+      if (observer) observer.disconnect();
+    };
+
+    // Reveal straight away when the element is already on screen at mount,
+    // so above-the-fold content never waits on an observer callback.
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      reveal();
+      return;
+    }
+
+    if (typeof IntersectionObserver !== 'undefined') {
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) reveal();
+        },
+        { threshold: options.threshold || 0.15, rootMargin: options.rootMargin || '0px' }
+      );
+      observer.observe(el);
+    }
+
+    // Safety net: some mobile browsers and in-app webviews never deliver an
+    // intersection callback. Content must still appear, so reveal it anyway.
+    const timer = setTimeout(reveal, options.fallbackMs || 1500);
 
     return () => {
-      if (ref.current) observer.unobserve(ref.current);
+      clearTimeout(timer);
+      if (observer) observer.disconnect();
     };
   }, []);
 
