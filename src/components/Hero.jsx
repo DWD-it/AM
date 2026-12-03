@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUpRight, Download } from 'lucide-react';
 import { facts, stats } from '../data/content';
 import Counter from './Counter';
+import DotsPortrait from './DotsPortrait';
 
 export default function Hero() {
   const [ready, setReady] = useState(false);
@@ -62,17 +63,7 @@ export default function Hero() {
 
           {/* Portrait slot. Drop a photo at /portrait.jpg and set facts.photo to fill it. */}
           {hasPhoto ? (
-            <figure className="hero-portrait">
-              <img
-                src={facts.photo}
-                alt={`${facts.name.en} — portrait`}
-                width="1200"
-                height="1200"
-                loading="eager"
-                decoding="async"
-              />
-              <figcaption className="eyebrow">{facts.city.en}</figcaption>
-            </figure>
+            <DotsPortrait />
           ) : null}
         </div>
       </div>
