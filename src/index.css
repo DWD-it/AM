@@ -720,3 +720,13 @@ img { max-width: 100%; }
   .card-tags .chip { font-size: 10px; padding: 2px 8px; }
   .card-links { gap: 14px; }
 }
+
+@media (max-width: 640px) {
+  .card-media { margin: 6px 6px 0; }
+  .card-body { padding: 10px 14px 12px; gap: 6px; }
+  .card-title { font-size: 1rem; }
+  .card-lead .card-title { font-size: 1rem; }
+  .card-text { font-size: 0.82rem; line-height: 1.42; }
+  .card-links { padding-top: 8px; }
+  .card-tags .chip { padding: 1px 7px; }
+}
