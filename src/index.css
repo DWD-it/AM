@@ -730,3 +730,10 @@ img { max-width: 100%; }
   .card-links { padding-top: 8px; }
   .card-tags .chip { padding: 1px 7px; }
 }
+
+@media (max-width: 640px) {
+  .card-media { margin: 3px 3px 0; }
+  .card-body { padding: 8px 12px 10px; gap: 5px; }
+  .card-text { font-size: 0.78rem; line-height: 1.38; }
+  .card-links { padding-top: 6px; }
+}
