@@ -1,8 +1,17 @@
 import { ArrowUpRight, Github } from 'lucide-react';
 import { projects } from '../data/content';
+import { doorOf } from '../data/doors';
 import Chapter from './Chapter';
 
-export default function Projects() {
+const filters = [
+  { id: 'all', label: 'All' },
+  { id: 'web', label: 'Web' },
+  { id: 'magixa', label: 'Magixa' },
+];
+
+export default function Projects({ filter = 'all', onFilter }) {
+  const shown = filter === 'all' ? projects : projects.filter((p) => doorOf(p.title) === filter);
+
   return (
     <section id="work" className="section band">
       <div className="shell">
@@ -17,10 +26,29 @@ export default function Projects() {
           </div>
 
           <div className="chapter-body">
+            <div className="filter-row" role="group" aria-label="Filter projects">
+              {filters.map((f) => {
+                const count = f.id === 'all'
+                  ? projects.length
+                  : projects.filter((p) => doorOf(p.title) === f.id).length;
+                return (
+                  <button
+                    key={f.id}
+                    type="button"
+                    className={`filter-chip ${filter === f.id ? 'on' : ''}`}
+                    aria-pressed={filter === f.id}
+                    onClick={() => onFilter(f.id)}
+                  >
+                    {f.label} <span className="filter-count">{count}</span>
+                  </button>
+                );
+              })}
+            </div>
+
             <div className="projects-grid">
-              {projects.map((p, i) => (
+              {shown.map((p, i) => (
                 <article
-                  className={`card reveal ${i === 0 ? 'card-lead' : ''}`}
+                  className={`card reveal ${i === 0 && filter === 'all' ? 'card-lead' : ''}`}
                   key={p.title}
                   style={{ '--i': i % 2 }}
                 >
