@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Nav from './components/Nav';
 import Hero from './components/Hero';
+import Doors from './components/Doors';
 import Projects from './components/Projects';
 import About from './components/About';
 import Journey from './components/Journey';
@@ -19,6 +20,7 @@ function initialTheme() {
 
 export default function App() {
   const [theme, setTheme] = useState(initialTheme);
+  const [workFilter, setWorkFilter] = useState('all');
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -27,6 +29,17 @@ export default function App() {
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', theme === 'dark' ? '#08090b' : '#f6f4ef');
   }, [theme]);
+
+  // A door sets the Work filter, then walks you to where that side lives.
+  const openDoor = (door) => {
+    setWorkFilter(door.filter || 'all');
+    const target = document.querySelector(door.target);
+    if (!target) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const top = target.getBoundingClientRect().top + window.scrollY - 56;
+    window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+    window.history.replaceState(null, '', door.target);
+  };
 
   // Reveal on scroll, with a stagger index carried on each element.
   useEffect(() => {
@@ -85,7 +98,8 @@ export default function App() {
       <Nav theme={theme} toggleTheme={() => setTheme(theme === 'dark' ? 'light' : 'dark')} />
       <main>
         <Hero />
-        <Projects />
+        <Doors onOpen={openDoor} />
+        <Projects filter={workFilter} onFilter={setWorkFilter} />
         <About />
         <Journey />
         <Skills />
