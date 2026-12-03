@@ -1,38 +1,46 @@
 import { GraduationCap, Cpu, Award, Users, Youtube } from 'lucide-react';
 import { journey } from '../data/content';
+import Chapter from './Chapter';
 
 const icons = [GraduationCap, Cpu, Award, Users, Youtube];
 
 export default function Journey() {
   return (
-    <section id="journey" className="section">
+    <section id="journey" className="section band">
       <div className="shell">
-        <div className="section-head">
-          <p className="eyebrow">Education & journey</p>
-          <h2 className="section-title">From the bench to the browser.</h2>
-        </div>
+        <div className="split">
+          <div className="chapter-col">
+            <Chapter
+              n="03"
+              label="Education & journey"
+              title="From the bench to the browser."
+            />
+          </div>
 
-        <ol className="timeline">
-          {journey.map((item, i) => {
-            const Icon = icons[i % icons.length];
-            return (
-              <li className="reveal" key={item.title}>
-                <span className="tl-icon"><Icon size={18} /></span>
-                <div className="panel tl-card">
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'baseline', justifyContent: 'space-between' }}>
-                    <div style={{ display: 'flex', alignItems: 'baseline', gap: 12 }}>
-                      <span className="tl-step">{String(i + 1).padStart(2, '0')}</span>
-                      <h3>{item.title}</h3>
+          <div className="chapter-body">
+            <ol className="timeline">
+              {journey.map((item, i) => {
+                const Icon = icons[i % icons.length];
+                return (
+                  <li className="reveal" key={item.title} style={{ '--i': Math.min(i, 4) }}>
+                    <span className="tl-icon"><Icon size={18} /></span>
+                    <div className="panel tl-card">
+                      <div className="tl-head">
+                        <div className="tl-head-left">
+                          <span className="tl-step">{String(i + 1).padStart(2, '0')}</span>
+                          <h3>{item.title}</h3>
+                        </div>
+                        <span className="tl-period">{item.period}</span>
+                      </div>
+                      <div className="tl-place">{item.place}</div>
+                      <p className="tl-text">{item.text}</p>
                     </div>
-                    <span className="tl-period">{item.period}</span>
-                  </div>
-                  <div style={{ color: 'var(--muted)', fontSize: 13.5, margin: '4px 0 8px' }}>{item.place}</div>
-                  <p style={{ color: 'var(--ink-soft)', margin: 0, fontSize: 14.5 }}>{item.text}</p>
-                </div>
-              </li>
-            );
-          })}
-        </ol>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        </div>
       </div>
     </section>
   );

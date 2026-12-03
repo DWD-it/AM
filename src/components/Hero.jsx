@@ -1,29 +1,43 @@
+import { useEffect, useState } from 'react';
 import { ArrowUpRight, Download } from 'lucide-react';
 import { facts, stats } from '../data/content';
+import Counter from './Counter';
+import Marquee from './Marquee';
 
 export default function Hero() {
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    const t = window.setTimeout(() => setReady(true), 80);
+    return () => window.clearTimeout(t);
+  }, []);
+
   return (
-    <section id="top" className="hero">
-      <div className="shell">
-        <p className="eyebrow" style={{ marginBottom: 26 }}>
+    <section id="top" className={`hero ${ready ? 'ready' : ''}`}>
+      <div className="hero-bg" aria-hidden="true">
+        <span className="hero-ghost">ABDULLAH</span>
+        <span className="hero-vignette" />
+      </div>
+
+      <div className="shell hero-inner">
+        <p className="eyebrow hero-kicker">
           Available for new projects · {facts.city.en}
         </p>
 
         <h1 className="display hero-name">
-          Abdullah
-          <br />
-          <span className="last">Mohammed Ali Hassan</span>
+          <span className="mask"><span>Abdullah</span></span>
+          <span className="mask"><span className="last">Mohammed Ali Hassan</span></span>
         </h1>
 
-        <div style={{ marginTop: 30, maxWidth: 720 }}>
+        <div className="hero-copy">
           <p className="hero-role">
             Web developer &amp; hardware engineer. Co‑founder at{' '}
-            <a href={facts.magixa} target="_blank" rel="noreferrer" style={{ color: 'var(--accent)' }}>Magixa</a>.
+            <a href={facts.magixa} target="_blank" rel="noreferrer" className="hero-magixa">Magixa</a>.
           </p>
           <p className="hero-ar" dir="rtl">
             عبدالله محمد علي حسن — مطور مواقع ومهندس إلكترونيات في الإسكندرية، مصر
           </p>
-          <p style={{ color: 'var(--muted)', marginTop: 18, maxWidth: 620 }}>
+          <p className="hero-lede">
             I build the software and I understand the hardware it runs on: web platforms, learning
             systems and electronics work, from the circuit bench to the interface.
           </p>
@@ -38,15 +52,24 @@ export default function Hero() {
           </a>
         </div>
 
-        <div className="stats">
+        <a className="hero-cue" href="#work" aria-label="Scroll to the work">
+          <span className="hero-cue-line" aria-hidden="true" />
+          <span className="eyebrow">Scroll</span>
+        </a>
+      </div>
+
+      <div className="hero-rail">
+        <div className="shell rail-inner">
           {stats.map((s) => (
             <div className="stat" key={s.label}>
-              <div className="stat-num">{s.num}</div>
+              <div className="stat-num"><Counter value={s.num} /></div>
               <div className="stat-label">{s.label}</div>
             </div>
           ))}
         </div>
       </div>
+
+      <Marquee />
     </section>
   );
 }
