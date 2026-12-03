@@ -671,3 +671,17 @@ img { max-width: 100%; }
 @media (min-width: 640px) { .door { border-left: 1px solid var(--line); } .door:first-child { border-left: 0; } }
 @media (min-width: 640px) and (max-width: 1023px) { .door:nth-child(odd) { border-left: 0; } }
 .hero-copy .hero-ar { text-align: left; }
+
+/* ---------- project cards: full screenshot, uniform, image over half the card ---------- */
+.projects-grid { grid-template-columns: 1fr !important; }
+.card-lead { grid-column: auto; }
+.card-media, .card-lead .card-media { aspect-ratio: 1200 / 750; }
+.card-media img { object-fit: contain; object-position: center; }
+.card-media::after { display: none; }
+.card .card-media img,
+.card:hover .card-media img,
+.card.reveal .card-media img,
+.card.reveal.in .card-media img,
+.card.reveal.in:hover .card-media img { transform: none; }
+.card-body { padding: 18px 20px 20px; gap: 10px; }
+.card-lead .card-title { font-size: 1.28rem; }
