@@ -11,7 +11,10 @@ export default function Contact() {
   const handleSubmit = (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    // Simulate secure network request
+    // Open the visitor's mail app with the message filled in, so it actually reaches Abdullah
+    const subject = encodeURIComponent(`Portfolio message from ${formData.name}`);
+    const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
+    window.location.href = `mailto:bm1943440@gmail.com?subject=${subject}&body=${body}`;
     setTimeout(() => {
       setIsSubmitting(false);
       setSubmitted(true);
@@ -50,7 +53,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-slate-500 dark:text-slate-400 font-medium mb-1">Email Protocol</p>
-                      <a href="mailto:contact@abdullah.com" className="text-lg text-slate-800 dark:text-white hover:text-neon-blue transition-colors">contact@abdullah.com</a>
+                      <a href="mailto:bm1943440@gmail.com" className="text-lg text-slate-800 dark:text-white hover:text-neon-blue transition-colors">bm1943440@gmail.com</a>
                     </div>
                   </div>
 

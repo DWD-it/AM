@@ -4,6 +4,7 @@ import { ExternalLink, Github, Cpu, BookOpen, Video, ShoppingCart, Briefcase, Us
 const projects = [
   {
     title: 'DWD Edu - AI Nano & GPS',
+    shot: '/projects/dwd-edu.jpg',
     description: 'أقوى مشروع: نظام إدارة تعليمي ذكي يتميز بوجود المساعد الذكي Ai Nano، بالإضافة إلى نظام تسجيل حضور وغياب دقيق يعتمد على تتبع الموقع (GPS).',
     icon: <Cpu className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%)', // مساحة لإضافة صورة المشروع
@@ -13,6 +14,8 @@ const projects = [
   },
   {
     title: 'IT Learning Hub / Sonix Edu',
+    source: 'https://github.com/abdullahprocom/Sonix-DevHub',
+    shot: '/projects/it-learning-hub.jpg',
     description: 'منصة تعليمية ضخمة للجامعات تقدم تجربة تعليمية متكاملة لطلاب تكنولوجيا المعلومات مع واجهة مستخدم عصرية.',
     icon: <BookOpen className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #2a0f12 0%, #4b1b1e 100%)',
@@ -22,6 +25,8 @@ const projects = [
   },
   {
     title: 'Games Sonix',
+    source: 'https://github.com/abdullahprocom/Games-Store',
+    shot: '/projects/games-sonix.jpg',
     description: 'متجر ألعاب إلكتروني بتصميم احترافي يتيح للمستخدمين استعراض وشراء أحدث الألعاب مع تجربة مستخدم سلسة.',
     icon: <ShoppingCart className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #0f2a1a 0%, #1b4b32 100%)',
@@ -31,6 +36,8 @@ const projects = [
   },
   {
     title: 'Go Lap (Google Ecosystem)',
+    source: 'https://github.com/abdullahprocom/GO_LAP',
+    shot: '/projects/go-lap.jpg',
     description: 'موقع يجمع خدمات وأدوات جوجل في لوحة تحكم واحدة بتصميم Glassmorphism فائق التطور وميزات بحث سريعة.',
     icon: <Compass className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #2e1a47 0%, #170d23 100%)',
@@ -40,6 +47,8 @@ const projects = [
   },
   {
     title: 'Store Electronics',
+    source: 'https://github.com/abdullahprocom/Sonix-Store',
+    shot: '/projects/store-electronics.jpg',
     description: 'متجر إلكتروني متخصص لبيع الإلكترونيات والأجهزة التقنية بأسلوب عرض جذاب وتصفح آمن.',
     icon: <Server className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #3d2c00 0%, #1f1600 100%)',
@@ -49,6 +58,7 @@ const projects = [
   },
   {
     title: 'Sonix IT',
+    source: 'https://github.com/abdullahprocom/Sonix-it',
     description: 'نموذج احترافي لموقع شركة يقدم خدمات تكنولوجيا المعلومات ويستعرض خبراتها بشكل موثوق وراقي.',
     icon: <Briefcase className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #002633 0%, #00131a 100%)',
@@ -58,6 +68,7 @@ const projects = [
   },
   {
     title: 'My Profile Builder',
+    shot: '/projects/profile-builder.jpg',
     description: 'منصة تتيح للمستخدمين إنشاء مواقع شخصية (بورتفوليو) بسهولة واحترافية لعرض مهاراتهم وإنجازاتهم.',
     icon: <User className="h-8 w-8" />,
     image: 'linear-gradient(135deg, #33001a 0%, #1a000d 100%)',
@@ -112,12 +123,22 @@ export default function Projects() {
                 className="h-48 w-full relative overflow-hidden flex items-center justify-center border-b border-white/5"
                 style={{ background: project.image }}
               >
-                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500"></div>
+                {project.shot && (
+                  <img
+                    src={project.shot}
+                    alt={`${project.title} website preview`}
+                    loading="lazy"
+                    width="800"
+                    height="500"
+                    className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  />
+                )}
+                <div className={`absolute inset-0 transition-colors duration-500 ${project.shot ? 'bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent' : 'bg-black/40 group-hover:bg-black/10'}`}></div>
                 
                 {/* 3D Cyber grid overlay */}
                 <div className="absolute inset-0 opacity-40 cyber-grid mix-blend-overlay transform perspective-[1000px] rotateX-12 scale-110 group-hover:rotate-0 transition-transform duration-700"></div>
                 
-                <div className={`relative z-10 p-5 rounded-2xl bg-gradient-to-br ${project.color} text-white shadow-[0_0_20px_rgba(0,0,0,0.5)] transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-500`}>
+                <div className={`${project.shot ? 'absolute bottom-3 left-3 p-2.5' : 'relative z-10 p-5'} rounded-2xl bg-gradient-to-br ${project.color} text-white shadow-[0_0_20px_rgba(0,0,0,0.5)] transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-500`}>
                   {project.icon}
                 </div>
                 
@@ -156,9 +177,14 @@ export default function Projects() {
                       <ExternalLink className="h-4 w-4 transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5 transition-transform" /> Live Demo
                     </a>
                   )}
-                  <button className="flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-neon-purple dark:text-slate-300 dark:hover:text-neon-purple transition-colors">
+                  <a
+                    href={project.source || 'https://github.com/abdullahprocom'}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-neon-purple dark:text-slate-300 dark:hover:text-neon-purple transition-colors"
+                  >
                     <Github className="h-4 w-4" /> Source
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>
