@@ -20,7 +20,7 @@ export default function Footer() {
           <nav aria-label="Profiles" className="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-600 dark:text-slate-400">
             <a href="https://github.com/abdullahprocom" target="_blank" rel="noreferrer me" className="hover:text-neon-blue transition-colors">GitHub</a>
             <a href="https://www.linkedin.com/in/abdallah-mohammed-ali" target="_blank" rel="noreferrer me" className="hover:text-neon-blue transition-colors">LinkedIn</a>
-            <a href="https://youtube.com/@abdullah_mohammed_aly" target="_blank" rel="noreferrer me" className="hover:text-neon-blue transition-colors">YouTube</a>
+            <a href="https://www.youtube.com/@Abdullah_mohammed_aly" target="_blank" rel="noreferrer me" className="hover:text-neon-blue transition-colors">YouTube</a>
             <a href="https://www.behance.net/3336f1d7" target="_blank" rel="noreferrer me" className="hover:text-neon-blue transition-colors">Behance</a>
           </nav>
 

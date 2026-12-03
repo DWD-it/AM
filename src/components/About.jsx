@@ -24,7 +24,7 @@ export default function About() {
               Self-Taught Creator & Engineer
             </h3>
             <p className="text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
-              I am a 2nd-year IT Student at Borg El Arab Technological University. My passion lies at the intersection of software development and electronics. I don't just write code; I understand the physical hardware that executes it.
+              I am a 3rd-year IT Student at Borg El Arab Technological University. My passion lies at the intersection of software development and electronics. I don't just write code; I understand the physical hardware that executes it.
             </p>
             <p className="text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">
               As an Electronics Expert (95.17% Diploma), I build the bridge between the digital and physical worlds. I pride myself on achieving a <span className="font-bold text-neon-blue">100% score in practical university exams</span>, reflecting my hands-on capability.
@@ -65,7 +65,7 @@ export default function About() {
                   Content Creator & Tech Educator. I break down complex programming and hardware concepts into simple, understandable videos for the Arab world.
                 </p>
                 <a 
-                  href="https://youtube.com/@abdullah_mohammed_aly?si=BU025koptf4ZEtYL" 
+                  href="https://www.youtube.com/@Abdullah_mohammed_aly" 
                   target="_blank" 
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-red-600 hover:bg-red-700 text-white font-medium transition-colors"

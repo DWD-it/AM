@@ -1,5 +1,5 @@
 import { useInView } from '../hooks/useAnimations';
-import { ExternalLink, Github, Cpu, BookOpen, Video, ShoppingCart, Briefcase, User, Compass, Server } from 'lucide-react';
+import { ExternalLink, Github, Cpu, BookOpen, Video, ShoppingCart, Briefcase, User, Compass, Server, Smartphone, Glasses, Terminal, Network, Coffee, Gamepad2, CircuitBoard, Layers } from 'lucide-react';
 
 const projects = [
   {
@@ -13,8 +13,40 @@ const projects = [
     link: 'https://dwd-edu.vercel.app/'
   },
   {
+    title: 'SellFast ERP & POS',
+    shot: '/projects/sellfast.jpg',
+    description: 'نظام ERP سحابي متكامل: نقاط بيع سريعة، مخازن متعددة الفروع، فواتير، وصلاحيات موظفين، مع العمل بدون إنترنت والمزامنة عند عودة الاتصال.',
+    icon: <Cpu className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%)',
+    tags: ['ERP', 'POS', 'Next.js', 'Offline'],
+    color: 'from-indigo-500 to-blue-500',
+    link: 'https://sellfast.magixa.tech/',
+    source: null
+  },
+  {
+    title: 'منصة الزتونة — IT Learning Hub',
+    shot: '/projects/zatoona.jpg',
+    description: 'استوديو أكاديمي لطلاب IT في جامعة برج العرب التكنولوجية: 7 مقررات وبنك أسئلة تفاعلي فيه 765 سؤال MCQ.',
+    icon: <BookOpen className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #052e2b 0%, #0f172a 100%)',
+    tags: ['Next.js', 'TypeScript', 'Education', 'MCQ'],
+    color: 'from-emerald-500 to-green-600',
+    link: 'https://z.magixa.tech/',
+    source: null
+  },
+  {
+    title: 'Magixa Tech Website',
+    shot: '/projects/magixa-site.jpg',
+    description: 'Co-Founder at Magixa: extended the existing site, frontend and backend, with the Magixa team. شريك مؤسس في Magixa، وطوّرت الموقع الحالي واجهة وخلفية مع الفريق.',
+    icon: <Layers className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #1a2e05 0%, #0f172a 100%)',
+    tags: ['Next.js', 'Team Project', 'Magixa'],
+    color: 'from-lime-400 to-green-500',
+    link: 'https://magixa.tech/',
+    source: null
+  },
+  {
     title: 'IT Learning Hub / Sonix Edu',
-    source: 'https://github.com/abdullahprocom/Sonix-DevHub',
     shot: '/projects/it-learning-hub.jpg',
     description: 'منصة تعليمية ضخمة للجامعات تقدم تجربة تعليمية متكاملة لطلاب تكنولوجيا المعلومات مع واجهة مستخدم عصرية.',
     icon: <BookOpen className="h-8 w-8" />,
@@ -47,7 +79,6 @@ const projects = [
   },
   {
     title: 'Store Electronics',
-    source: 'https://github.com/abdullahprocom/Sonix-Store',
     shot: '/projects/store-electronics.jpg',
     description: 'متجر إلكتروني متخصص لبيع الإلكترونيات والأجهزة التقنية بأسلوب عرض جذاب وتصفح آمن.',
     icon: <Server className="h-8 w-8" />,
@@ -83,7 +114,96 @@ const projects = [
     image: 'linear-gradient(135deg, #4d0000 0%, #260000 100%)',
     tags: ['YouTube', 'Content Creation', 'Teaching'],
     color: 'from-red-600 to-red-800',
-    link: 'https://youtube.com/@abdullah_mohammed_aly'
+    link: 'https://www.youtube.com/@Abdullah_mohammed_aly'
+  },
+  {
+    title: 'تطبيق ختمة القرآن وحصن المسلم',
+    shot: '/projects/quran-app.jpg',
+    description: 'تطبيق إسلامي للهواتف يعمل بدون إنترنت: القرآن كاملاً، حصن المسلم، مواقيت الصلاة بالـ GPS والأذان والأذكار.',
+    icon: <Smartphone className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #052e1f 0%, #0f172a 100%)',
+    tags: ['React Native', 'Expo', 'Android', 'Offline'],
+    color: 'from-emerald-500 to-teal-600',
+    link: 'https://play.google.com/store/apps/details?id=com.abdallah.quranapp',
+    linkLabel: 'Google Play',
+    source: null
+  },
+  {
+    title: 'Nova AI',
+    shot: '/projects/nova-ai.jpg',
+    description: 'صفحة هبوط تسويقية لنظارات واقع معزز ذكية بتصميم زجاجي وإضاءة نيون.',
+    icon: <Glasses className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #2e1065 0%, #0f172a 100%)',
+    tags: ['Landing Page', 'Glassmorphism', 'JavaScript'],
+    color: 'from-violet-500 to-fuchsia-500',
+    link: 'https://nova-ai-inky.vercel.app/',
+    source: 'https://github.com/abdullahprocom/Nova-AI'
+  },
+  {
+    title: 'CodeLevel',
+    shot: '/projects/code-level.jpg',
+    description: 'بيئة تدريب وتحديات برمجية تفاعلية مع محرر أكواد Monaco Editor مدمج في المتصفح.',
+    icon: <Terminal className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #1e293b 0%, #0f172a 100%)',
+    tags: ['Monaco Editor', 'Gamification', 'JavaScript'],
+    color: 'from-orange-500 to-amber-500',
+    link: 'https://code-level-murex.vercel.app/',
+    source: null
+  },
+  {
+    title: 'DS Master',
+    shot: '/projects/ds-master.jpg',
+    description: 'منصة بصرية تفاعلية لشرح واختبار تراكيب البيانات والخوارزميات.',
+    icon: <Network className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #3b0764 0%, #0f172a 100%)',
+    tags: ['Data Structures', 'Algorithms', 'Interactive'],
+    color: 'from-purple-500 to-pink-500',
+    link: 'https://ds-master.vercel.app/',
+    source: 'https://github.com/abdullahprocom/ds-master'
+  },
+  {
+    title: 'Java Study Hub',
+    shot: '/projects/java-study-hub.jpg',
+    description: 'بوابة لتعلم برمجة جافا على 10 أسابيع مع أمثلة كودية ومحرك اختبارات فيه أكثر من 250 سؤالاً.',
+    icon: <Coffee className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #172554 0%, #0f172a 100%)',
+    tags: ['Java', 'Education', 'Quiz Engine'],
+    color: 'from-blue-500 to-indigo-500',
+    link: 'https://java-study-hup.vercel.app/',
+    source: 'https://github.com/abdullahprocom/java'
+  },
+  {
+    title: 'Games Store Pro',
+    shot: '/projects/game-store-pro.jpg',
+    description: 'متجر إلكتروني للألعاب الرقمية مع فلاتر فورية حسب التصنيف وسلة مشتريات سلسة.',
+    icon: <Gamepad2 className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #500724 0%, #0f172a 100%)',
+    tags: ['E-commerce', 'Gaming', 'Filters'],
+    color: 'from-pink-500 to-rose-600',
+    link: 'https://game-store-pro.vercel.app/',
+    source: null
+  },
+  {
+    title: 'Circuit Shop',
+    shot: '/projects/circuit-shop.jpg',
+    description: 'متجر لمكونات الإلكترونيات وإكسسوارات الحاسب مع بحث لحظي وطلب بنقرة واحدة عبر الواتساب.',
+    icon: <CircuitBoard className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #082f49 0%, #0f172a 100%)',
+    tags: ['E-commerce', 'Electronics', 'WhatsApp'],
+    color: 'from-sky-500 to-cyan-500',
+    link: 'https://circuit-shop.vercel.app/',
+    source: null
+  },
+  {
+    title: 'Sonix DevHub',
+    shot: '/projects/sonix-dev-hub.jpg',
+    description: 'بوابة دورات برمجية تفاعلية فيها أكثر من 16 دورة وفيديو، مع مجسم شبكي ثلاثي الأبعاد بتقنية Three.js.',
+    icon: <Layers className="h-8 w-8" />,
+    image: 'linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%)',
+    tags: ['Three.js', 'WebGL', 'Courses'],
+    color: 'from-cyan-500 to-blue-600',
+    link: 'https://sonix-dev-hub.vercel.app/',
+    source: 'https://github.com/abdullahprocom/Sonix-DevHub'
   }
 ];
 
@@ -174,9 +294,10 @@ export default function Projects() {
                       rel="noreferrer"
                       className="flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-neon-blue dark:text-slate-300 dark:hover:text-neon-blue transition-all group/btn"
                     >
-                      <ExternalLink className="h-4 w-4 transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5 transition-transform" /> Live Demo
+                      <ExternalLink className="h-4 w-4 transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5 transition-transform" /> {project.linkLabel || 'Live Demo'}
                     </a>
                   )}
+                  {project.source !== null && (
                   <a
                     href={project.source || 'https://github.com/abdullahprocom'}
                     target="_blank"
@@ -185,6 +306,7 @@ export default function Projects() {
                   >
                     <Github className="h-4 w-4" /> Source
                   </a>
+                  )}
                 </div>
               </div>
             </div>

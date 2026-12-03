@@ -27,6 +27,10 @@ export default function Hero() {
             <span className="gradient-text mt-2 block pb-2">IT Student & Hardware-Software Architect</span>
           </h1>
 
+          <p className="mx-auto mb-4 text-base font-medium text-slate-600 dark:text-slate-300">
+            Co-Founder, <a href="https://magixa.tech/" target="_blank" rel="noreferrer" className="text-neon-blue hover:underline">Magixa</a> <span className="text-slate-400">· since Aug 2026</span>
+          </p>
+
           <p className="mx-auto mb-10 max-w-2xl text-lg text-slate-600 dark:text-slate-300 sm:text-xl">
             Crafting digital experiences and engineering the hardware that runs them. Bridging the gap between code and physical circuits.
           </p>

@@ -14,7 +14,7 @@ export default function Contact() {
     // Open the visitor's mail app with the message filled in, so it actually reaches Abdullah
     const subject = encodeURIComponent(`Portfolio message from ${formData.name}`);
     const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
-    window.location.href = `mailto:bm1943440@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:abdallah.aly.eg@gmail.com?subject=${subject}&body=${body}`;
     setTimeout(() => {
       setIsSubmitting(false);
       setSubmitted(true);
@@ -53,7 +53,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-slate-500 dark:text-slate-400 font-medium mb-1">Email Protocol</p>
-                      <a href="mailto:bm1943440@gmail.com" className="text-lg text-slate-800 dark:text-white hover:text-neon-blue transition-colors">bm1943440@gmail.com</a>
+                      <a href="mailto:abdallah.aly.eg@gmail.com" className="text-lg text-slate-800 dark:text-white hover:text-neon-blue transition-colors">abdallah.aly.eg@gmail.com</a>
                     </div>
                   </div>
 
@@ -82,7 +82,7 @@ export default function Contact() {
               <div className="mt-12 pt-8 border-t border-slate-200 dark:border-white/10">
                 <p className="text-sm text-slate-500 dark:text-slate-400 font-medium mb-4">Connect on Socials</p>
                 <div className="flex gap-4">
-                  <a href="https://youtube.com/@abdullah_mohammed_aly?si=BU025koptf4ZEtYL" target="_blank" rel="noreferrer" className="p-3 bg-slate-100 dark:bg-white/5 rounded-xl hover:bg-red-500 hover:text-white dark:hover:bg-red-500 transition-all text-slate-600 dark:text-slate-400 group">
+                  <a href="https://www.youtube.com/@Abdullah_mohammed_aly" target="_blank" rel="noreferrer" className="p-3 bg-slate-100 dark:bg-white/5 rounded-xl hover:bg-red-500 hover:text-white dark:hover:bg-red-500 transition-all text-slate-600 dark:text-slate-400 group">
                     <Youtube className="h-5 w-5 transform group-hover:scale-110 transition-transform" />
                   </a>
                   <a href="https://www.facebook.com/share/1N5J7kkuSW/" target="_blank" rel="noreferrer" className="p-3 bg-slate-100 dark:bg-white/5 rounded-xl hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all text-slate-600 dark:text-slate-400 group">

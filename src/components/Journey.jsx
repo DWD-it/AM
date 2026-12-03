@@ -7,7 +7,7 @@ const items = [
     color: 'text-neon-blue bg-neon-blue/10',
     title: 'IT Student',
     place: 'Borg El Arab Technological University',
-    period: 'Current',
+    period: '2024 - 2028 (3rd year)',
     text: 'Studying Information Technology: programming, data structures, computer architecture and networking basics.',
   },
   {
@@ -29,10 +29,10 @@ const items = [
   {
     icon: <Users className="h-5 w-5" />,
     color: 'text-neon-green bg-neon-green/10',
-    title: 'Team Leader, Magixa',
+    title: 'Co-Founder, Magixa',
     place: 'Web and software team',
     period: 'Since Aug 2026',
-    text: 'Leading a small team of four developers that builds websites, apps and tools.',
+    text: 'Co-founded a small team of four developers that builds websites, apps and tools.',
   },
   {
     icon: <Youtube className="h-5 w-5" />,
