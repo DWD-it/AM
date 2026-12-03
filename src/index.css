@@ -665,3 +665,9 @@ img { max-width: 100%; }
 @media (min-width: 900px) {
   .hero.has-photo .hero-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); align-items: end; gap: 48px; }
 }
+
+/* ---------- nit fixes ---------- */
+.door { border-left: 0; }
+@media (min-width: 640px) { .door { border-left: 1px solid var(--line); } .door:first-child { border-left: 0; } }
+@media (min-width: 640px) and (max-width: 1023px) { .door:nth-child(odd) { border-left: 0; } }
+.hero-copy .hero-ar { text-align: left; }
