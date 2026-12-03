@@ -1,74 +1,79 @@
-import { Download, ChevronRight, Cpu, Code2 } from 'lucide-react';
+import { Download, ArrowUpRight } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section id="home" className="relative flex min-h-screen items-center justify-center pt-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-        <div
-          className="glass-card hero-enter p-8 md:p-12 lg:p-16 mx-auto max-w-4xl text-center"
-        >
-          {/* Subtle badge */}
-          <div className="mb-6 inline-flex animate-bounce-gentle items-center gap-2 rounded-full border border-neon-blue/30 bg-neon-blue/10 px-4 py-1.5 text-sm font-medium text-neon-blue backdrop-blur-sm">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-neon-blue opacity-75"></span>
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-neon-blue"></span>
-            </span>
-            Available for New Projects
-          </div>
+    <section id="home" className="film-grain relative flex min-h-screen items-center overflow-hidden">
+      <div className="light-sweep" aria-hidden="true" />
+      <div className="film-vignette absolute inset-0" aria-hidden="true" />
 
-          <h1 className="mb-6 font-display text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-            <span className="block text-slate-800 dark:text-white">Abdullah Mohammed</span>
-            <span className="gradient-text mt-2 block pb-2">IT Student & Hardware-Software Architect</span>
-          </h1>
-
-          <p className="mx-auto mb-4 text-base font-medium text-slate-600 dark:text-slate-300">
-            Co-Founder, <a href="https://magixa.tech/" target="_blank" rel="noreferrer" className="text-neon-blue hover:underline">Magixa</a> <span className="text-slate-400">· since Aug 2026</span>
-          </p>
-
-          <p className="mx-auto mb-10 max-w-2xl text-lg text-slate-600 dark:text-slate-300 sm:text-xl">
-            Crafting digital experiences and engineering the hardware that runs them. Bridging the gap between code and physical circuits.
-          </p>
-
-          <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <a href="/CV.pdf" download className="cyber-btn group flex w-full items-center justify-center gap-2 sm:w-auto">
-              <Download className="h-5 w-5 transition-transform group-hover:-translate-y-1" />
-              <span>Download CV</span>
-            </a>
-            
-            <a href="#projects" className="group flex w-full items-center justify-center gap-2 rounded-xl border border-slate-300 dark:border-white/20 bg-white/50 dark:bg-white/5 px-8 py-4 font-semibold backdrop-blur-sm transition-all hover:bg-white/80 dark:hover:bg-white/10 sm:w-auto">
-              <span>Explore My Work</span>
-              <ChevronRight className="h-5 w-5 transition-transform group-hover:translate-x-1 text-neon-blue" />
-            </a>
-          </div>
-
-          {/* Mini highlight stats */}
-          <div className="mt-16 grid grid-cols-2 gap-4 border-t border-slate-200 dark:border-white/10 pt-8 sm:grid-cols-4">
-            <div className="flex flex-col items-center">
-              <div className="mb-2 rounded-lg bg-neon-blue/10 p-3 text-neon-blue">
-                <Code2 className="h-6 w-6" />
-              </div>
-              <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Software</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <div className="mb-2 rounded-lg bg-neon-purple/10 p-3 text-neon-purple">
-                <Cpu className="h-6 w-6" />
-              </div>
-              <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Hardware</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <div className="mb-2 rounded-lg bg-neon-pink/10 p-3 text-neon-pink">
-                <span className="font-bold text-xl">100%</span>
-              </div>
-              <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Practical Score</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <div className="mb-2 rounded-lg bg-neon-green/10 p-3 text-neon-green">
-                <span className="font-bold text-xl">95.1%</span>
-              </div>
-              <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Diploma</span>
-            </div>
-          </div>
+      <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1180px] flex-col justify-center px-6 pb-20 pt-28 sm:px-10">
+        <div className="flex items-center gap-3">
+          <span className="relative flex h-1.5 w-1.5">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--warm)] opacity-60" />
+            <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[var(--warm)]" />
+          </span>
+          <span className="eyebrow">Available for new projects</span>
         </div>
+
+        <h1 className="display mt-8 text-[clamp(2.9rem,8vw,6.2rem)]">
+          <span className="block">Abdullah</span>
+          <span className="block">Mohammed</span>
+        </h1>
+
+        <div className="mt-8 flex items-center gap-4">
+          <span className="hair w-12 shrink-0 sm:w-20" />
+          <p className="text-[clamp(0.95rem,1.7vw,1.2rem)] font-light tracking-[0.01em] text-[var(--muted)]">
+            IT Student &amp; Hardware-Software Architect
+          </p>
+        </div>
+
+        <p className="eyebrow mt-5">
+          Co-Founder,{' '}
+          <a
+            href="https://magixa.tech/"
+            target="_blank"
+            rel="noreferrer"
+            className="text-[var(--accent)] underline decoration-[var(--hair)] decoration-1 underline-offset-4 transition-colors hover:text-[var(--paper)]"
+          >
+            Magixa
+          </a>{' '}
+          <span className="text-[var(--muted)]">· since Aug 2026</span>
+        </p>
+
+        <p className="mt-7 max-w-[46ch] text-[0.98rem] leading-relaxed text-[var(--muted)]">
+          Crafting digital experiences and engineering the hardware that runs them. Bridging the gap
+          between code and physical circuits.
+        </p>
+
+        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a href="/CV.pdf" download className="btn-solid group">
+            <Download className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-0.5" />
+            <span>Download CV</span>
+          </a>
+          <a href="#projects" className="btn-ghost group">
+            <span>Explore my work</span>
+            <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </a>
+        </div>
+
+        <dl className="mt-16 grid grid-cols-2 gap-x-6 gap-y-7 border-t border-[var(--hair)] pt-7 sm:grid-cols-4">
+          {[
+            { value: 'Software', label: 'Web & apps' },
+            { value: 'Hardware', label: 'Circuits & IoT' },
+            { value: '100%', label: 'Practical score' },
+            { value: '95.1%', label: 'Electronics diploma' },
+          ].map((stat) => (
+            <div key={stat.label}>
+              <dt className="display text-lg tracking-tight text-[var(--paper)] sm:text-xl">{stat.value}</dt>
+              <dd className="eyebrow mt-1.5">{stat.label}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <div className="pointer-events-none absolute bottom-8 right-6 z-10 hidden items-center gap-3 lg:flex">
+        <span className="scroll-cue eyebrow text-[0.6rem]">Scroll</span>
+        <span className="h-14 w-px bg-[var(--hair)]" />
       </div>
     </section>
   );

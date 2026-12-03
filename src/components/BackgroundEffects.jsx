@@ -40,10 +40,10 @@ export default function BackgroundEffects() {
 
       {/* Large glowing orbs with mouse parallax */}
       <div
-        className="floating-orb h-[500px] w-[500px] opacity-20"
+        className="floating-orb h-[500px] w-[500px] opacity-10"
         style={{
           background: isDark
-            ? 'radial-gradient(circle, rgba(0,212,255,0.4) 0%, transparent 70%)'
+            ? 'radial-gradient(circle, rgba(143,179,255,0.28) 0%, transparent 70%)'
             : 'radial-gradient(circle, rgba(51,120,255,0.15) 0%, transparent 70%)',
           top: '10%',
           left: '15%',
@@ -52,10 +52,10 @@ export default function BackgroundEffects() {
         }}
       />
       <div
-        className="floating-orb h-[400px] w-[400px] opacity-15"
+        className="floating-orb h-[400px] w-[400px] opacity-[0.08]"
         style={{
           background: isDark
-            ? 'radial-gradient(circle, rgba(168,85,247,0.4) 0%, transparent 70%)'
+            ? 'radial-gradient(circle, rgba(143,179,255,0.22) 0%, transparent 70%)'
             : 'radial-gradient(circle, rgba(168,85,247,0.12) 0%, transparent 70%)',
           top: '50%',
           right: '10%',
@@ -68,7 +68,7 @@ export default function BackgroundEffects() {
         className="floating-orb h-[350px] w-[350px] opacity-10"
         style={{
           background: isDark
-            ? 'radial-gradient(circle, rgba(236,72,153,0.35) 0%, transparent 70%)'
+            ? 'radial-gradient(circle, rgba(230,185,128,0.16) 0%, transparent 70%)'
             : 'radial-gradient(circle, rgba(236,72,153,0.1) 0%, transparent 70%)',
           bottom: '10%',
           left: '40%',
@@ -81,7 +81,7 @@ export default function BackgroundEffects() {
         className="floating-orb h-[300px] w-[300px] opacity-10"
         style={{
           background: isDark
-            ? 'radial-gradient(circle, rgba(34,211,238,0.3) 0%, transparent 70%)'
+            ? 'radial-gradient(circle, rgba(143,179,255,0.16) 0%, transparent 70%)'
             : 'radial-gradient(circle, rgba(34,211,238,0.08) 0%, transparent 70%)',
           top: '30%',
           left: '60%',
@@ -103,7 +103,7 @@ export default function BackgroundEffects() {
             color: isDark ? tech.color : `${tech.color}99`,
             animationDelay: tech.delay,
             animationDuration: `${15 + i * 2}s`,
-            opacity: isDark ? 0.12 : 0.08,
+            opacity: isDark ? 0.08 : 0.06,
           }}
         >
           {tech.label}
