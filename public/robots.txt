@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdallahmohamed.vercel.app/sitemap.xml
