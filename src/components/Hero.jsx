@@ -17,7 +17,7 @@ export default function Hero() {
 
         <div style={{ marginTop: 30, maxWidth: 720 }}>
           <p className="hero-role">
-            Web developer &amp; hardware engineer. Co-founder at{' '}
+            Web developer &amp; hardware engineer. Co‑founder at{' '}
             <a href={facts.magixa} target="_blank" rel="noreferrer" style={{ color: 'var(--accent)' }}>Magixa</a>.
           </p>
           <p className="hero-ar" dir="rtl">

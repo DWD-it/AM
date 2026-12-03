@@ -30,20 +30,22 @@ export default function About() {
               </p>
             </div>
 
-            <div style={{ marginTop: 8 }}>
-              <div className="fact-row">
-                <span className="fact-icon"><GraduationCap size={18} /></span>
-                <div>
-                  <div className="fact-title">IT student</div>
-                  <div className="fact-sub">Borg El Arab Technological University · 2024–2028</div>
-                </div>
+            <div className="fact-grid">
+              <div className="fact-cell">
+                <div className="k">Studying</div>
+                <div className="v">IT · 3rd year</div>
               </div>
-              <div className="fact-row">
-                <span className="fact-icon"><Cpu size={18} /></span>
-                <div>
-                  <div className="fact-title">Electronics</div>
-                  <div className="fact-sub">Diploma 95.17% · Arduino · PCB · IoT · PLC</div>
-                </div>
+              <div className="fact-cell">
+                <div className="k">University</div>
+                <div className="v">Borg El Arab Technological</div>
+              </div>
+              <div className="fact-cell">
+                <div className="k">Electronics diploma</div>
+                <div className="v">95.17%</div>
+              </div>
+              <div className="fact-cell">
+                <div className="k">Practical exams</div>
+                <div className="v">100%</div>
               </div>
             </div>
           </div>

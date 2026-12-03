@@ -18,9 +18,12 @@ export default function Journey() {
             return (
               <li className="reveal" key={item.title}>
                 <span className="tl-icon"><Icon size={18} /></span>
-                <div className="panel" style={{ padding: 20 }}>
+                <div className="panel tl-card">
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'baseline', justifyContent: 'space-between' }}>
-                    <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.05rem', margin: 0 }}>{item.title}</h3>
+                    <div style={{ display: 'flex', alignItems: 'baseline', gap: 12 }}>
+                      <span className="tl-step">{String(i + 1).padStart(2, '0')}</span>
+                      <h3>{item.title}</h3>
+                    </div>
                     <span className="tl-period">{item.period}</span>
                   </div>
                   <div style={{ color: 'var(--muted)', fontSize: 13.5, margin: '4px 0 8px' }}>{item.place}</div>

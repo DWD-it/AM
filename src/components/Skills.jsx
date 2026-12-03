@@ -12,7 +12,10 @@ export default function Skills() {
         <div className="skill-groups">
           {skills.map((group) => (
             <div className="panel skill-group reveal" key={group.title}>
-              <h3>{group.title}</h3>
+              <div className="skill-group-head">
+                <h3>{group.title}</h3>
+                <span className="count">{String(group.items.length).padStart(2, '0')}</span>
+              </div>
               <div style={{ display: 'grid', gap: 14 }}>
                 {group.items.map((s) => (
                   <div key={s.name}>
