@@ -599,3 +599,16 @@ img { max-width: 100%; }
   .card.reveal .card-media img { transform: none; }
   .reveal { transition-delay: 0ms; }
 }
+
+/* ---------- cinematic pass, mobile trim ---------- */
+.hero-ghost { opacity: .32; }
+
+@media (max-width: 639px) {
+  .hero { min-height: auto; padding-top: 96px; }
+  .hero-ghost { display: none; }
+  .hero-copy { margin-top: 20px; }
+  .hero-lede { margin-top: 14px; }
+  .hero-cue { display: none; }
+  .hero-actions { margin-top: 22px; gap: 10px; flex-wrap: nowrap; }
+  .hero-actions .btn { padding: 12px 16px; font-size: 14px; }
+}
