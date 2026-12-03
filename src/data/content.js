@@ -243,7 +243,7 @@ export const facts = {
   whatsapp: "https://wa.me/201285512241",
   cv: "/CV.pdf",
   // Portrait slot for the hero. Put the file at /portrait.jpg and set this to "/portrait.jpg".
-  photo: null,
+  photo: "/portrait.jpg",
   magixa: "https://magixa.tech/",
   youtube: "https://www.youtube.com/@Abdullah_mohammed_aly",
   github: "https://github.com/abdullahprocom",
