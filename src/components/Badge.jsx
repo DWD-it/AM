@@ -17,7 +17,7 @@ export default function Badge() {
     const draw = () => {
       const rot = Math.max(-35, Math.min(35, s.x * 0.22 + s.vx * 0.012));
       el.style.transform = `translate(${s.x}px, ${s.y}px) rotate(${rot}deg)`;
-      const w = box.clientWidth, top = 0, cx = w / 2;
+      const w = box.clientWidth, top = -260, cx = w / 2;
       const ex = cx + s.x, ey = 56 + s.y + 10;
       line.setAttribute('d', `M ${cx} ${top} Q ${cx + s.x * 0.2} ${ey * 0.6} ${ex} ${ey}`);
     };
