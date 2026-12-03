@@ -66,8 +66,8 @@ export default function Hero() {
               <img
                 src={facts.photo}
                 alt={`${facts.name.en} — portrait`}
-                width="900"
-                height="1200"
+                width="1200"
+                height="1600"
                 loading="eager"
                 decoding="async"
               />
