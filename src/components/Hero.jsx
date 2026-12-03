@@ -1,17 +1,11 @@
 import { Download, ChevronRight, Cpu, Code2 } from 'lucide-react';
-import { useInView } from '../hooks/useAnimations';
 
 export default function Hero() {
-  const [ref, isVisible] = useInView();
-
   return (
     <section id="home" className="relative flex min-h-screen items-center justify-center pt-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-        <div 
-          ref={ref}
-          className={`glass-card p-8 md:p-12 lg:p-16 mx-auto max-w-4xl text-center transform transition-all duration-1000 ${
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-          }`}
+        <div
+          className="glass-card hero-enter p-8 md:p-12 lg:p-16 mx-auto max-w-4xl text-center"
         >
           {/* Subtle badge */}
           <div className="mb-6 inline-flex animate-bounce-gentle items-center gap-2 rounded-full border border-neon-blue/30 bg-neon-blue/10 px-4 py-1.5 text-sm font-medium text-neon-blue backdrop-blur-sm">
