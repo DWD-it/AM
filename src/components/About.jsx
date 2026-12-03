@@ -1,80 +1,65 @@
-import { useInView } from '../hooks/useAnimations';
-import { Youtube, GraduationCap, Award, Zap } from 'lucide-react';
+import { GraduationCap, Cpu, Youtube, ArrowUpRight } from 'lucide-react';
+import { facts } from '../data/content';
 
 export default function About() {
-  const [ref, isVisible] = useInView({ threshold: 0.2 });
-
   return (
-    <section id="about" className="relative py-20 z-10">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold md:text-4xl neon-text inline-block">About Me</h2>
-          <div className="section-line"></div>
+    <section id="about" className="section">
+      <div className="shell">
+        <div className="section-head">
+          <p className="eyebrow">About</p>
+          <h2 className="section-title">Software that runs on real hardware.</h2>
         </div>
 
-        <div 
-          ref={ref}
-          className={`grid gap-8 lg:grid-cols-2 items-center transition-all duration-1000 ${
-            isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}
-        >
-          {/* Left column: Text */}
-          <div className="glass-card p-8 order-2 lg:order-1">
-            <h3 className="text-2xl font-bold mb-4 text-slate-800 dark:text-white">
-              Self-Taught Creator & Engineer
-            </h3>
-            <p className="text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
-              I am a 3rd-year IT Student at Borg El Arab Technological University. My passion lies at the intersection of software development and electronics. I don't just write code; I understand the physical hardware that executes it.
-            </p>
-            <p className="text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">
-              As an Electronics Expert (95.17% Diploma), I build the bridge between the digital and physical worlds. I pride myself on achieving a <span className="font-bold text-neon-blue">100% score in practical university exams</span>, reflecting my hands-on capability.
-            </p>
+        <div className="two-col">
+          <div className="panel" style={{ padding: 28 }}>
+            <div className="prose">
+              <p>
+                I am a third-year <strong>IT student at Borg El Arab Technological University</strong>,
+                working at the intersection of software development and electronics. I do not just
+                write code, I understand the physical hardware that executes it.
+              </p>
+              <p>
+                With an <strong>electronics diploma at 95.17%</strong> and a{' '}
+                <strong>100% score in practical university exams</strong>, I build the bridge between
+                the digital and the physical: PCB work, microcontrollers, PLC and PC hardware on one
+                side, React interfaces and full web platforms on the other.
+              </p>
+              <p>
+                I co-founded <strong>Magixa</strong>, a small team of four developers building
+                websites, apps and tools, and I teach what I learn on YouTube in Arabic.
+              </p>
+            </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="flex items-start gap-3">
-                <div className="p-2 bg-neon-blue/10 rounded-lg text-neon-blue">
-                  <GraduationCap className="h-5 w-5" />
-                </div>
+            <div style={{ marginTop: 8 }}>
+              <div className="fact-row">
+                <span className="fact-icon"><GraduationCap size={18} /></span>
                 <div>
-                  <h4 className="font-semibold text-slate-800 dark:text-white">IT Student</h4>
-                  <p className="text-sm text-slate-500 dark:text-slate-400">Borg El Arab Tech University</p>
+                  <div className="fact-title">IT student</div>
+                  <div className="fact-sub">Borg El Arab Technological University · 2024–2028</div>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
-                <div className="p-2 bg-neon-purple/10 rounded-lg text-neon-purple">
-                  <Award className="h-5 w-5" />
-                </div>
+              <div className="fact-row">
+                <span className="fact-icon"><Cpu size={18} /></span>
                 <div>
-                  <h4 className="font-semibold text-slate-800 dark:text-white">Electronics Expert</h4>
-                  <p className="text-sm text-slate-500 dark:text-slate-400">95.17% Diploma Score</p>
+                  <div className="fact-title">Electronics</div>
+                  <div className="fact-sub">Diploma 95.17% · Arduino · PCB · IoT · PLC</div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Right column: YouTube highlight */}
-          <div className="order-1 lg:order-2">
-            <div className="glass-card p-1 relative overflow-hidden group">
-              <div className="absolute inset-0 bg-gradient-to-br from-red-500/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="glass-card bg-slate-900/50 p-8 h-full flex flex-col items-center justify-center text-center relative z-10">
-                <div className="w-20 h-20 bg-red-500/20 rounded-full flex items-center justify-center mb-6 animate-glow-pulse">
-                  <Youtube className="h-10 w-10 text-red-500" />
-                </div>
-                <h3 className="text-2xl font-bold mb-2 text-white">اتعلم تكنولوجيا ببساطه</h3>
-                <p className="text-slate-300 mb-6">
-                  Content Creator & Tech Educator. I break down complex programming and hardware concepts into simple, understandable videos for the Arab world.
-                </p>
-                <a 
-                  href="https://www.youtube.com/@Abdullah_mohammed_aly" 
-                  target="_blank" 
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-red-600 hover:bg-red-700 text-white font-medium transition-colors"
-                >
-                  <Zap className="h-4 w-4" />
-                  Visit Channel
-                </a>
-              </div>
-            </div>
+          <div className="panel" style={{ padding: 28, display: 'flex', flexDirection: 'column', gap: 16 }}>
+            <span className="eyebrow">Teaching</span>
+            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', margin: 0, letterSpacing: '-0.02em' }}>
+              اتعلم تكنولوجيا ببساطه
+            </h3>
+            <p style={{ color: 'var(--muted)', margin: 0 }}>
+              A YouTube channel where I break down programming and hardware into simple Arabic
+              lessons: HTML, Python, Linux and electronics, explained with whiteboard animation.
+            </p>
+            <a className="btn" href={facts.youtube} target="_blank" rel="noreferrer" style={{ alignSelf: 'flex-start', marginTop: 'auto' }}>
+              <Youtube size={16} /> Visit the channel <ArrowUpRight size={15} />
+            </a>
           </div>
         </div>
       </div>
