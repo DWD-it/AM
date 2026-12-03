@@ -251,7 +251,7 @@ export const facts = {
 };
 
 export const stats = [
-  { num: "18", label: "Projects shipped" },
+  { num: "19", label: "Projects shipped" },
   { num: "765", label: "MCQs authored" },
   { num: "95.17%", label: "Electronics diploma" },
   { num: "100%", label: "Practical exams" },
