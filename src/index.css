@@ -277,3 +277,13 @@ html:not(.dark) .input-glow:focus {
   0% { opacity: 0; transform: translateY(30px); }
   100% { opacity: 1; transform: translateY(0); }
 }
+
+/* Hero entrance: motion only. Opacity is never left at 0, so the hero stays
+   visible even if animations or observers never run (mobile webviews). */
+.hero-enter {
+  animation: hero-enter 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes hero-enter {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
