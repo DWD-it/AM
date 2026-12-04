@@ -23,7 +23,7 @@ export const doors = [
     id: 'magixa',
     n: '03',
     title: 'Magixa',
-    line: 'The team I co-founded: ERP, POS and a learning platform.',
+    line: 'The team I founded: ERP, POS and a learning platform.',
     meta: '3 products',
     target: '#work',
     filter: 'magixa',
