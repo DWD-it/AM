@@ -27,14 +27,15 @@ export default function Hero() {
             </p>
 
             <h1 className="display hero-name">
-              <span className="mask"><span>Abdullah</span></span>
-              <span className="mask"><span className="last">Mohammed Ali Hassan</span></span>
+              <span className="mask"><span>Abdallah</span></span>
+              <span className="mask"><span className="last">Mohamed Ali</span></span>
             </h1>
 
             <div className="hero-copy">
               <p className="hero-role">
-                Web developer &amp; hardware engineer. Co‑founder at{' '}
-                <a href={facts.magixa} target="_blank" rel="noreferrer" className="hero-magixa">Magixa</a>.
+                Founder of{' '}
+                <a href={facts.magixa} target="_blank" rel="noreferrer" className="hero-magixa">Magixa</a>
+                {' '}&amp; Web Developer. Web developer &amp; hardware engineer.
               </p>
               <p className="hero-ar" dir="rtl">
                 عبدالله محمد علي حسن — مطور مواقع ومهندس إلكترونيات في الإسكندرية، مصر
