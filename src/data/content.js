@@ -42,7 +42,7 @@ export const projects = [
   {
     "title": "Magixa Tech Website",
     "shot": "/projects/magixa-site.jpg",
-    "description": "Co-Founder at Magixa: extended the existing site, frontend and backend, with the Magixa team. شريك مؤسس في Magixa، وطوّرت الموقع الحالي واجهة وخلفية مع الفريق.",
+    "description": "Founder at Magixa: extended the existing site, frontend and backend, with the Magixa team. مؤسس في Magixa، وطوّرت الموقع الحالي واجهة وخلفية مع الفريق.",
     "link": "https://magixa.tech/",
     "source": null,
     "tags": [
@@ -263,7 +263,7 @@ export const journey = [
   { title: "IT Student", place: "Borg El Arab Technological University", period: "2024 - 2028 (3rd year)", text: "Studying information technology: programming, data structures, computer architecture and networking basics." },
   { title: "Electronics Diploma, 95.17%", place: "Technical Institute of Science and Technology", period: "Completed", text: "Digital electronics, optoelectronics, power electronics, microcontrollers, PLC and fault finding with the multimeter. Certificates of appreciation in electronics." },
   { title: "Arduino Level 1 Certificate", place: "University course", period: "Certified", text: "Hands-on Arduino and IoT work, plus a 100% score in practical university exams." },
-  { title: "Co-Founder, Magixa", place: "Web and software team", period: "Since Aug 2026", text: "Co-founded a small team of four developers that builds websites, apps and tools." },
+  { title: "Founder, Magixa", place: "Web and software team", period: "Since Aug 2026", text: "Founded a small team of four developers that builds websites, apps and tools." },
   { title: "Tech educator on YouTube", place: "اتعلم تكنولوجيا ببساطه", period: "Ongoing", text: "Simple Arabic tutorials on HTML, Python, Linux and hardware, with whiteboard-animation explainers." },
 ];
 
