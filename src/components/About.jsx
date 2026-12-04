@@ -30,7 +30,7 @@ export default function About() {
                   side, React interfaces and full web platforms on the other.
                 </p>
                 <p>
-                  I co-founded <strong>Magixa</strong>, a small team of four developers building
+                  I founded <strong>Magixa</strong>, a small team of four developers building
                   websites, apps and tools, and I teach what I learn on YouTube in Arabic.
                 </p>
               </div>
