@@ -29,7 +29,7 @@ export const projects = [
   {
     "title": "منصة الزتونة — IT Learning Hub",
     "shot": "/projects/zatoona.jpg",
-    "description": "استوديو أكاديمي لطلاب IT في جامعة برج العرب التكنولوجية: 7 مقررات وبنك أسئلة تفاعلي فيه 765 سؤال MCQ.",
+    "description": "من أبرز مشاريعه: منصة تعليمية لطلاب IT في جامعة برج العرب التكنولوجية، فيها 7 مقررات وبنك أسئلة تفاعلي فيه 765 سؤال MCQ.",
     "link": "https://z.magixa.tech/",
     "source": null,
     "tags": [
