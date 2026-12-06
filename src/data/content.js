@@ -235,7 +235,7 @@ export const projects = [
 ];
 
 export const facts = {
-  name: { en: "Abdullah Mohammed Ali Hassan", ar: "عبدالله محمد علي حسن" },
+  name: { en: "Abdallah Mohamed Ali Hassan", ar: "عبدالله محمد علي حسن" },
   role: { en: "Web developer & hardware engineer", ar: "مطور مواقع ومهندس إلكترونيات" },
   city: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
   email: "abdallah.aly.eg@gmail.com",

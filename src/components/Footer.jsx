@@ -7,6 +7,7 @@ const socials = [
   { name: 'Behance', href: facts.behance },
   { name: 'Wellfound', href: facts.wellfound },
   { name: 'Magixa', href: facts.magixa },
+  { name: 'About', href: '/about' },
 ];
 
 export default function Footer() {

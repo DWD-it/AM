@@ -26,7 +26,7 @@ export default function Nav({ theme, toggleTheme }) {
       <div className="shell nav-inner">
         <a href="#top" className="brand" aria-label={`${facts.name.en} — home`}>
           <span className="brand-mark">AM</span>
-          <span>Abdullah Mohammed</span>
+          <span>Abdallah Mohamed</span>
         </a>
 
         <nav className="nav-links" aria-label="Sections">
