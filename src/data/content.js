@@ -269,7 +269,7 @@ export const journey = [
 ];
 
 export const skills = [
-  { title: "Frontend & web", items: [ { name: "HTML", level: 90 }, { name: "CSS", level: 85 }, { name: "JavaScript", level: 80 }, { name: "React.js", level: 75 }, { name: "Full-stack via AI", level: 95 } ] },
+  { title: "Frontend & web", items: [ { name: "HTML", level: 90 }, { name: "CSS", level: 85 }, { name: "JavaScript", level: 80 }, { name: "React.js", level: 75 }, { name: "Full-stack development", level: 95 } ] },
   { title: "Hardware & systems", items: [ { name: "Electronics repair", level: 95 }, { name: "PCB design", level: 90 }, { name: "Arduino (Level 1 cert)", level: 85 }, { name: "IoT", level: 80 }, { name: "PLC & PC hardware", level: 85 } ] },
   { title: "CS & backend foundations", items: [ { name: "C / C++", level: 80 }, { name: "Java / Python", level: 75 }, { name: "PHP", level: 70 }, { name: "MySQL", level: 80 }, { name: "Data structures", level: 85 } ] },
   { title: "Academic & networking", items: [ { name: "CCNA intro", level: 80 }, { name: "Cybersecurity basics", level: 75 }, { name: "Computer architecture", level: 90 } ] },
