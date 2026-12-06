@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "abdullah-mohamed.magixa.tech" }],
+      "destination": "https://abdallahmohamed.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
