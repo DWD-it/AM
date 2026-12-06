@@ -248,6 +248,7 @@ export const facts = {
   youtube: "https://www.youtube.com/@Abdullah_mohammed_aly",
   github: "https://github.com/abdullahprocom",
   linkedin: "https://www.linkedin.com/in/abdallah-mohammed-ali",
+  nabesh: "https://nabesh.com/ar/@abdullahprocom",
   behance: "https://www.behance.net/3336f1d7",
   wellfound: "https://wellfound.com/u/abdallah-mohamed-14",
 };
