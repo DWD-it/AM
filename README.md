@@ -25,7 +25,7 @@ This portfolio is built with a "Next-Gen Glassmorphism" aesthetic combined with 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/abdullah-mohamed-dev/AM.git
+   git clone https://github.com/abdallah-eg/AM.git
    cd AM
    ```
 
