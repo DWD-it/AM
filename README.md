@@ -1,6 +1,6 @@
 # 🌌 Premium Cyberpunk Portfolio
 
-Welcome to the personal portfolio of **Abdullah Mohammed Ali Hassan** — IT Student, Full-Stack Developer, and Hardware-Software Architect.
+Welcome to the personal portfolio of **Abdallah Mohamed Ali** — IT Student, Full-Stack Developer, and Hardware-Software Architect.
 
 This portfolio is built with a "Next-Gen Glassmorphism" aesthetic combined with a "High-Tech / Cyberpunk" dark mode theme. It features 3D interactive cards, smooth floating animations, and a responsive layout that bridges the digital software world with physical hardware concepts.
 
@@ -25,7 +25,7 @@ This portfolio is built with a "Next-Gen Glassmorphism" aesthetic combined with 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/DWD-it/AM.git
+   git clone https://github.com/abdullahprocom/AM.git
    cd AM
    ```
 
@@ -42,7 +42,7 @@ This portfolio is built with a "Next-Gen Glassmorphism" aesthetic combined with 
 
 ## 👨‍💻 About The Developer
 
-**Abdullah Mohammed** is a 2nd-year IT Student at Borg El Arab Technological University. With a 95.17% Diploma in Electronics and a 100% score in practical university exams, he uniquely bridges the gap between software development and physical hardware circuits. He is also the creator behind the educational YouTube channel [اتعلم تكنولوجيا ببساطه](https://youtube.com/@abdullah_mohammed_aly).
+**Abdallah Mohamed Ali** is a 2nd-year IT Student at Borg El Arab Technological University. With a 95.17% Diploma in Electronics and a 100% score in practical university exams, he uniquely bridges the gap between software development and physical hardware circuits. He is also the creator behind the educational YouTube channel [اتعلم تكنولوجيا ببساطه](https://youtube.com/@abdullah_mohammed_aly).
 
 ---
 *Built with ❤️ using React & Tailwind CSS.*
