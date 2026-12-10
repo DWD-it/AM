@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Paint the right theme before the first frame; no flash, no layout shift.
+      (function () {
+        try {
+          var saved = localStorage.getItem('am-theme');
+          var theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          document.documentElement.setAttribute('data-theme', theme);
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      /* First-paint styles, inline so the very first frame is already on brand. */
+      html, body { margin: 0; background: #08090b; color: #f6f3ed; }
+      html[data-theme="light"], html[data-theme="light"] body { background: #f6f4ef; color: #14161a; }
+      #boot {
+        position: fixed; inset: 0; z-index: 90; display: flex; align-items: center; justify-content: center;
+        flex-direction: column; gap: 18px; background: inherit; transition: opacity 220ms ease;
+      }
+      #boot .mark {
+        font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; letter-spacing: 0.34em;
+        text-transform: uppercase; color: #9fa2a9;
+      }
+      #boot .bar { width: 132px; height: 1px; background: rgba(255,255,255,0.16); overflow: hidden; }
+      html[data-theme="light"] #boot .bar { background: rgba(20,22,26,0.16); }
+      #boot .bar span { display: block; width: 40%; height: 100%; background: #e2a76f; animation: boot-slide 1.1s ease-in-out infinite; }
+      @keyframes boot-slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+      @media (prefers-reduced-motion: reduce) { #boot .bar span { animation: none; width: 100%; } }
+    </style>
+    <title>عبدالله محمد علي حسن | Abdallah Mohamed Ali Hassan — Full-Stack Developer</title>
+    <meta name="description" content="عبدالله محمد علي حسن (Abdallah Mohamed Ali Hassan / Abdullah Mohammed Ali Hassan) — Full-Stack Developer in Alexandria, Egypt. Builds web platforms with React and Next.js, founder of the Magixa software team, IT student at Borg El Arab Technological University, electronics engineer. مطور Full-Stack ومواقع ومهندس إلكترونيات من الإسكندرية، مصر." />
+    <meta name="keywords" content="Abdallah Mohamed Ali Hassan, Abdullah Mohammed Ali Hassan, Abdullah Mohammed, Abdullah Mohammed Ali, Abdallah Mohamed, عبدالله محمد علي حسن, عبدالله محمد علي حسن علي, عبدالله محمد علي حسن خليل, عبدالله محمد علي, Portfolio, Full-Stack Developer, Software Developer, Web Developer, Hardware Engineer, Electronics, Arduino, IoT, React, Next.js, Alexandria, Egypt, Borg El Arab, Magixa" />
+    <meta name="author" content="Abdallah Mohamed Ali Hassan (عبدالله محمد علي حسن)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#08090b" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://abdullah-mohamed.magixa.tech/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Abdallah Mohamed Ali Hassan | Portfolio" />
+    <meta property="og:url" content="https://abdullah-mohamed.magixa.tech/" />
+    <meta property="og:title" content="عبدالله محمد علي حسن | Abdallah Mohamed Ali Hassan — Full-Stack Developer" />
+    <meta property="og:description" content="عبدالله محمد علي حسن (Abdallah Mohamed Ali Hassan) — Full-Stack Developer in Alexandria, Egypt. Founder at Magixa. Websites, learning platforms and electronics projects. مطور Full-Stack ومهندس إلكترونيات." />
+    <meta property="og:image" content="https://abdullah-mohamed.magixa.tech/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="عبدالله محمد علي حسن — Abdallah Mohamed Ali Hassan, Full-Stack Developer" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_EG" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="عبدالله محمد علي حسن | Abdallah Mohamed Ali Hassan — Full-Stack Developer" />
+    <meta name="twitter:description" content="عبدالله محمد علي حسن (Abdallah Mohamed Ali Hassan) — Full-Stack Developer in Alexandria, Egypt. Websites, learning platforms and electronics projects." />
+    <meta name="twitter:image" content="https://abdullah-mohamed.magixa.tech/og-image.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://abdullah-mohamed.magixa.tech/#person",
+          "name": "Abdallah Mohamed Ali Hassan",
+          "alternateName": [
+            "Abdullah Mohammed Ali Hassan",
+            "Abdallah Mohamed Ali Hassan Khalil",
+            "Abdullah Mohammed Ali Hassan Khalil",
+            "Abdallah Mohamed Ali",
+            "Abdullah Mohammed",
+            "Abdallah Mohamed",
+            "عبدالله محمد علي حسن",
+            "عبدالله محمد علي",
+            "عبدالله محمد علي حسن علي",
+            "عبدالله محمد علي حسن خليل"
+          ],
+          "url": "https://abdullah-mohamed.magixa.tech/",
+          "image": "https://abdullah-mohamed.magixa.tech/og-image.png",
+          "jobTitle": "Full-Stack Developer",
+          "description": "IT student at Borg El Arab Technological University, web developer and electronics engineer from Alexandria, Egypt. مطور مواقع ومهندس إلكترونيات من الإسكندرية، مصر.",
+          "email": "mailto:abdallah.aly.eg@gmail.com",
+          "worksFor": { "@type": "Organization", "name": "Magixa", "url": "https://magixa.tech/", "description": "Web and software team" },
+          "hasOccupation": [{ "@type": "Occupation", "name": "Full-Stack Developer" }, { "@type": "Occupation", "name": "Founder, Magixa" }, { "@type": "Occupation", "name": "Web Developer" }, { "@type": "Occupation", "name": "IT Student & Hardware-Software Architect" }],
+          "address": { "@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG" },
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Borg El Arab Technological University" }
+          ],
+          "knowsAbout": ["Web development", "React", "JavaScript", "HTML", "CSS", "C++", "Python", "PHP", "MySQL", "Electronics", "Arduino", "IoT", "PLC", "PCB design"],
+          "sameAs": [
+            "https://github.com/abdallah-eg",
+            "https://www.linkedin.com/in/abdallah-mohammed-ali",
+            "https://nabesh.com/ar/@abdullahprocom",
+            "https://www.youtube.com/@Abdullah_mohammed_aly",
+            "https://www.behance.net/3336f1d7",
+            "https://wellfound.com/u/abdallah-mohamed-14",
+            "https://magixa.tech/",
+            "https://abdallahmohamed.vercel.app/"
+          ],
+          "mainEntityOfPage": "https://abdullah-mohamed.magixa.tech/"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://abdullah-mohamed.magixa.tech/#website",
+          "url": "https://abdullah-mohamed.magixa.tech/",
+          "name": "Abdallah Mohamed Ali Hassan | Portfolio",
+          "inLanguage": ["en", "ar"],
+          "publisher": { "@id": "https://abdullah-mohamed.magixa.tech/#person" }
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://abdullah-mohamed.magixa.tech/#service",
+          "name": "Abdallah Mohamed Ali Hassan - Web Development & Electronics",
+          "url": "https://abdullah-mohamed.magixa.tech/",
+          "image": "https://abdullah-mohamed.magixa.tech/og-image.png",
+          "description": "Web development, learning platforms and electronics work by Abdallah Mohamed Ali Hassan, founder of the Magixa team in Alexandria, Egypt.",
+          "email": "mailto:abdallah.aly.eg@gmail.com",
+          "telephone": "+201285512241",
+          "founder": { "@id": "https://abdullah-mohamed.magixa.tech/#person" },
+          "address": { "@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG" },
+          "areaServed": [
+            { "@type": "City", "name": "Alexandria" },
+            { "@type": "Country", "name": "Egypt" }
+          ],
+          "knowsAbout": ["Web development", "React", "JavaScript", "Electronics", "Arduino", "IoT", "PLC"],
+          "sameAs": [
+            "https://github.com/abdallah-eg",
+            "https://www.linkedin.com/in/abdallah-mohammed-ali",
+            "https://nabesh.com/ar/@abdullahprocom",
+            "https://www.youtube.com/@Abdullah_mohammed_aly",
+            "https://magixa.tech/"
+          ]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://abdullah-mohamed.magixa.tech/#page",
+          "url": "https://abdullah-mohamed.magixa.tech/",
+          "mainEntity": { "@id": "https://abdullah-mohamed.magixa.tech/#person" }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="boot" aria-hidden="true">
+      <div class="mark">Abdallah Mohamed</div>
+      <div class="bar"><span></span></div>
+    </div>
+    <div id="root">
+      <!-- Static content for search engines and no-JS visitors. React replaces it on load. -->
+      <main style="font-family:Inter,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:56px 22px;color:#f6f3ed;background:#08090b;min-height:100vh;line-height:1.65">
+        <h1>Abdallah Mohamed Ali Hassan — عبدالله محمد علي حسن</h1>
+        <p>Full-Stack Developer in Alexandria, Egypt. Web developer and electronics engineer. مطور Full-Stack ومواقع ومهندس إلكترونيات في الإسكندرية، مصر.</p>
+        <p>Profiles: <a href="https://github.com/abdallah-eg" rel="me">GitHub</a> · <a href="https://www.linkedin.com/in/abdallah-mohammed-ali" rel="me">LinkedIn</a> · <a href="https://nabesh.com/ar/@abdullahprocom" rel="me">Nabesh</a> · <a href="https://magixa.tech/" rel="me">Magixa</a></p>
+        <p>Founder, <a href="https://magixa.tech/">Magixa</a>, since Aug 2026.</p>
+        <p>IT Student &amp; Hardware-Software Architect, Alexandria, Egypt.</p>
+        <p>Crafting digital experiences and engineering the hardware that runs them. Bridging the gap between code and physical circuits.</p>
+        <h2>About</h2>
+        <p>Third-year IT student at Borg El Arab Technological University. Passionate about the intersection of software development and electronics. Electronics diploma with a 95.17% score and a 100% score in practical university exams. Creator of the YouTube channel اتعلم تكنولوجيا ببساطه (Learn Tech Simply).</p>
+        <h2>Skills</h2>
+        <p>HTML, CSS, JavaScript, React.js, C / C++, Java, Python, PHP, MySQL, Data Structures, Electronics repair, PCB design, Arduino, IoT, PLC and PC hardware, CCNA intro, cybersecurity basics.</p>
+        <h2>Projects</h2>
+        <ul>
+          <li><a href="https://magixa.tech/">Magixa Tech website</a>: founder, extended the existing site, frontend and backend, with the Magixa team.</li>
+          <li><a href="https://sellfast.magixa.tech/">SellFast ERP &amp; POS</a>: cloud ERP with point of sale, multi-branch inventory and offline mode.</li>
+          <li><a href="https://z.magixa.tech/">Zatoona IT Learning Hub</a>: one of his notable projects, a study platform for IT students with 765 MCQs.</li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.abdallah.quranapp">Quran and Hisn al-Muslim app</a>: offline Android app with prayer times and azkar.</li>
+          <li><a href="https://nova-ai-inky.vercel.app/">Nova AI</a>, <a href="https://code-level-murex.vercel.app/">CodeLevel</a>, <a href="https://ds-master.vercel.app/">DS Master</a>, <a href="https://java-study-hup.vercel.app/">Java Study Hub</a>, <a href="https://game-store-pro.vercel.app/">Games Store Pro</a>, <a href="https://circuit-shop.vercel.app/">Circuit Shop</a>, <a href="https://sonix-dev-hub.vercel.app/">Sonix DevHub</a>.</li>
+          <li><a href="https://dwd-edu.vercel.app/">DWD Edu</a>: smart education management system with an AI assistant and GPS attendance.</li>
+          <li><a href="https://it-learning-hub.netlify.app/">IT Learning Hub / Sonix Edu</a>: learning platform for university IT students.</li>
+          <li><a href="https://games-sonix.netlify.app/">Games Sonix</a>: online games store.</li>
+          <li><a href="https://go-lap.netlify.app/">Go Lap</a>: Google tools and services in one dashboard.</li>
+          <li><a href="https://store-electroncs.netlify.app/">Store Electronics</a>: electronics online store.</li>
+          <li><a href="https://sonix-it.netlify.app/">Sonix IT</a>: IT company website template.</li>
+          <li><a href="https://myprofile-abdallah.netlify.app/">My Profile Builder</a>: build a personal portfolio site.</li>
+          <li><a href="https://www.youtube.com/@Abdullah_mohammed_aly">YouTube channel</a>: programming and hardware tutorials in Arabic.</li>
+        </ul>
+        <h2>Contact</h2>
+        <p><a href="mailto:abdallah.aly.eg@gmail.com">abdallah.aly.eg@gmail.com</a> · <a href="https://wa.me/201285512241">WhatsApp +20 128 551 2241</a> · <a href="/CV.pdf">Download CV</a></p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
